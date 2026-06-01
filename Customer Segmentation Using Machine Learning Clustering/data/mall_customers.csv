@@ -1,0 +1,16 @@
+CustomerID,CustomerName,Gender,Age,Annual Income,Spending Score,LastPurchaseDays,NumPurchases
+1,Aditi Sharma,Female,24,"₹ 40,000",77,12,14
+2,Rahul Mehta,Male,31,"₹ 72,000",79,35,9
+3,Priya Iyer,Female,22,"₹ 29,000",81,8,18
+4,Ankit Patel,Male,35,"₹ 90,000",60,42,7
+5,Nisha Verma,Female,28,"₹ 58,000",85,16,13
+6,Rohit Singh,Male,45,"₹ 120,000",45,60,5
+7,Deepa Nair,Female,33,"₹ 66,000",50,50,6
+8,Manish Gupta,Male,39,"₹ 82,000",55,38,8
+9,Sneha Reddy,Female,26,"₹ 47,000",95,5,21
+10,Sameer Khan,Male,41,"₹ 110,000",40,72,4
+11,Meera Joshi,Female,30,"₹ 65,000",68,22,11
+12,Arjun Desai,Male,27,"₹ 54,000",92,10,19
+13,Sunita Rao,Female,49,"₹ 130,000",30,88,3
+14,Vikram Bhat,Male,36,"₹ 75,000",58,45,7
+15,Kavita Sinha,Female,23,"₹ 35,000",88,9,17
